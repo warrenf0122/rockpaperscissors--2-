@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Rock, Paper, Scissors, X, Y, Shoot!</h1>
+
+
+    <div id="score">
+        
+        <div id="userScore">Wins: 0</div>
+        <div id="computerScore">Losses: 0</div>
+        <div id="gamesPlayed">Games Played: 0</div>
+
+    </div>
+
+
+    
+    <div id="selection">
+
+        <div id="userContainer">
+            <p id="userStatus">Awaiting user selection...</p>
+            <div id="buttonContainer">
+                <button id="rockButton" data-value=0>Rock</button>
+                <button id="paperButton" data-value=1>Paper</button>
+                <button id="scissorsButton" data-value=2>Scissors</button>
+                <button id="xButton" data-value=3>X</button>
+                <button id="yButton" data-value=4>Y</button>
+            </div>
+            <br>
+            <button id="select">Select</button>
+        </div>
+
+        <button id="shoot">Shoot!</button>
+
+        <div id="computerContainer">
+            <p id="computerStatus">Awaiting computer selection...</p>
+        </div>
+
+    </div>
+
+
+
+    <div id="results">
+        <div id="userResult"></div>
+
+        <div id="textResult">waiting...</div>
+
+        <div id="computerResult"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
